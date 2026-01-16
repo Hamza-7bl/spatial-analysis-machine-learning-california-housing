@@ -1,0 +1,13 @@
+# Bibliothèques pour la manipulation et l'analyse des données
+numpy
+pandas
+
+# Bibliothèques pour la visualisation des données
+matplotlib
+seaborn
+
+# Bibliothèque pour le Machine Learning
+scikit-learn
+
+# Environnement interactif (optionnel)
+jupyter
